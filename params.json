@@ -1,0 +1,65 @@
+[
+  {
+    "name": "prop",
+    "type": "str",
+    "default": "delta.autoOptimize.autoCompact,delta.columnMapping.mode,delta.enableChangeDataFeed,delta.enableDeletionVectors,delta.enableRowTracking,delta.checkpointPolicy,delta.logRetentionDuration",
+    "help": "Propriedades obrigatórias para serem validadas a existência",
+    "active": true
+  },
+  {
+    "name": "tabl_tag_product",
+    "type": "str",
+    "default": "domain,dataproduct,businessowner,technicalowner,datahistory,ingestiontype,openconsumption,lastupdated,frequency,initiative,release,supportemail",
+    "help": "Tags obrigatórias de tabelas a serem avaliadas sua existência",
+    "active": true
+  },
+  {
+    "name": "tabl_tag_platform",
+    "type": "str",
+    "default": "domain,businessowner,datahistory,lastupdated,frequency,initiative,supportemail",
+    "help": "Tags obrigatórias de tabelas a serem avaliadas sua existência",
+    "active": true
+  },
+  {
+    "name": "col_tag_product",
+    "type": "str",
+    "default": null,
+    "help": "Tags obrigatórias de colunas a serem avaliadas sua existência",
+    "active": true
+  },
+  {
+    "name": "col_tag_platform",
+    "type": "str",
+    "default": null,
+    "help": "Tags obrigatórias de colunas a serem avaliadas sua existência",
+    "active": true
+  },
+  {
+    "name": "schema_tag_product",
+    "type": "str",
+    "default": "businessowner,businessownerbkp,release",
+    "help": "Tags obrigatórias de schemas a serem avaliadas sua existência",
+    "active": true
+  },
+  {
+    "name": "schema_tag_platform",
+    "type": "str",
+    "default": "technicalowner",
+    "help": "Tags obrigatórias de schemas a serem avaliadas sua existência",
+    "active": true
+  },
+  {
+    "name": "only_true_tag",
+    "type": "str",
+    "default": "restricted,hypercare,incidentactive,ispk,ispii,issensitive,openconsumption",
+    "help": "Tags que quando informadas devem ser true",
+    "active": true
+  },
+  {
+    "name": "mail_tag",
+    "type": "str",
+    "default": "businessowner,businessownerbkp,technicalowner,steward,supportemail",
+    "help": "Tags que quando informadas devem conter e-mails",
+    "active": true
+  }
+]
